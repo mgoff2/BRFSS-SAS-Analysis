@@ -194,7 +194,7 @@ logistic regression to just depression (clinical diagnosis), there was an odds r
 
 Data drinkers; 
 	set combination; 
-		if depression = 1 then heavy2= 1;
+		if depressed = 1 then heavy2= 1;
 		else delete; 
 run; 
 
